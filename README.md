@@ -2,7 +2,7 @@
 
 # RoopNodeRTX
 
-**Live face swap and live AI video for Windows.** Show up on camera as an AI character in real time — in Zoom,
+**Live face swap and live AI video for Windows.** Show up on camera as an AI character in real time — in WhatsApp, Zoom,
 Google Meet, Microsoft Teams, Discord, OBS and any app that uses a webcam.
 
 > This repository holds the **public documentation** for RoopNodeRTX. The application itself is a commercial
@@ -53,7 +53,7 @@ More graphics (social covers, posters, story/feed sizes) are in [`assets/promo/`
 ## System requirements (short version)
 
 - Windows 10 or 11, 64-bit
-- NVIDIA RTX GPU (6 GB+, 16 GB+ for Scope AI) **or** any PC via the CPU edition + a cloud GPU
+- NVIDIA RTX GPU (6 GB+, 16 GB+ for Scope AI) **or** any PC via the CPU Cloud edition
 - A webcam, USB camera or DroidCam
 
 ## License
