@@ -13,7 +13,7 @@ Google Meet, Microsoft Teams, Discord, OBS and any app that uses a webcam.
 | Engine | What it does |
 | --- | --- |
 | **DeepLivecam** | Fast local real-time face swap at full frame rate. |
-| **Scope AI** | Full AI video (StreamDiffusionV2). Runs on an NVIDIA GPU or on a cloud GPU. |
+| **Scope AI** | Full AI video (StreamDiffusionV2 and Longlive). Runs on an NVIDIA GPU or on a cloud GPU. |
 | **Avatar AI** | Your camera animates a single photo into a live talking avatar (LivePortrait). |
 | **Lucy cloud** | Decart Lucy 2.5 cloud AI video — works on any PC. |
 
